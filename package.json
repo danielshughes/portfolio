@@ -9,7 +9,7 @@
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
-    "workerd@1.20261123.1": true,
+    "workerd@1.20261208.1": true,
     "fsevents": false
   },
   "scripts": {
@@ -40,28 +40,32 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "@cloudflare/config": "0.32.1",
+    "@cloudflare/config": "1.1.1",
     "@playwright/test": "1.64.1",
     "@types/node": "26.6.11",
     "@typescript/native": "npm:typescript@7.0.2",
-    "astro": "7.4.13",
-    "cf": "1.0.0-rc.6",
+    "astro": "7.4.14",
+    "cf": "1.1.0",
     "esbuild": "0.28.2",
-    "eslint": "10.15.0",
-    "eslint-plugin-astro": "3.2.2",
-    "miniflare": "5.20261123.1-beta",
-    "prettier": "3.10.1",
+    "eslint": "10.16.0",
+    "eslint-plugin-astro": "3.2.3",
+    "miniflare": "5.20261208.1",
+    "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "8.74.0",
-    "wrangler": "4.168.0"
+    "wrangler": "4.173.1"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "5.3.0",
-    "@fontsource-variable/space-grotesk": "5.3.0"
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource-variable/space-grotesk": "5.3.1"
   },
   "overrides": {
     "sharp": "0.35.5",
-    "playwright-core": "1.64.1"
+    "playwright-core": "1.64.1",
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
   }
 }
