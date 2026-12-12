@@ -57,3 +57,5 @@ Feature PRs target `develop`; production promotion is a reviewed `develop` to `m
 The required `quality` job always reports. Docs-only changes retain secret scanning; code changes require full quality or the exact-tree proof in `scripts/ci-reuse.mjs`. Keep fresh dependency auditing and secret scanning, full-check fallback on ambiguous proof, and independent environment builds/migrations. A green docs-only or reused job is not itself a full-check proof. See operations for queue semantics and deployment verification.
 
 After a verified merge, clean up its feature branch only after checking merged content, open PRs, worktrees and unique work. Preserve persistent `main`/`develop` branches and user edits. A squash merge requires content verification, not ancestry alone.
+
+`.ignore` keeps the lockfile and generated noise out of default agent searches. Read those files directly when debugging; never edit them by hand.
