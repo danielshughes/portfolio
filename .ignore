@@ -1,0 +1,7 @@
+# Tracked noise that agent searches (ripgrep, Claude Code, OpenCode) should skip.
+# Agents can still open these files directly; never edit them by hand.
+package-lock.json
+**/*.min.js
+**/*.min.css
+**/*.map
+**/__snapshots__/**
